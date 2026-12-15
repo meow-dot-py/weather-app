@@ -1,8 +1,20 @@
-# Weather
+<p align="center">
+  <img src="assets/icon.svg" width="88" alt="Weather">
+</p>
 
-A minimal, true-OLED, ad-free Android weather client written in **Kotlin + Jetpack Compose** and powered by [Open-Meteo](https://open-meteo.com/).
+<h1 align="center">Weather</h1>
 
-Zero API keys, zero trackers, zero location permissions — just fast local-first weather in a ~1.5 MB minified APK.
+<p align="center">
+  <b>Minimal, true-OLED, ad-free weather for Android.</b><br>
+  Powered by Open-Meteo with zero API keys, zero trackers, and zero GPS permissions.
+</p>
+
+<p align="center">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-56B4F5">
+  <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-56B4F5">
+  <img alt="Kotlin and Compose" src="https://img.shields.io/badge/Kotlin%20%2B%20Compose-Material%203-8B92A5">
+  <img alt="Minified APK" src="https://img.shields.io/badge/APK-~1.5%20MB-8B92A5">
+</p>
 
 ---
 
@@ -20,54 +32,37 @@ Zero API keys, zero trackers, zero location permissions — just fast local-firs
 * **Instant unit switching** — toggle `°C / °F`, `km/h / mph` (also converts visibility `km / mi`), and `US / EU` AQI locally with zero network refetches.
 * **Timezone & DST safe** — handles half-hour timezones, DST fall-back transitions, and polar sunrise/sunset edge cases cleanly.
 
----
+## Download
+
+Grab the latest prebuilt minified APK (~1.5 MB) from [Releases](https://github.com/meow-dot-py/weather-app/releases/latest).
 
 ## Tech Stack
 
 * **Language / UI:** Kotlin `2.1.20`, Jetpack Compose (`compose-bom:2025.05.00`, Material 3)
 * **Networking:** OkHttp `4.12.0` + `kotlinx.serialization` `1.8.1`
 * **Persistence:** Jetpack DataStore Preferences + atomic per-city JSON disk cache
-* **Data:** Open-Meteo Forecast, Air Quality, and Geocoding APIs (free, no API key required)
+* **Data:** [Open-Meteo](https://open-meteo.com/) Forecast, Air Quality, and Geocoding APIs (free, no API key required)
 * **Targets:** Android 8.0+ (`minSdk = 26`, `targetSdk = 35`, `compileSdk = 36`)
 
----
+## Building & Testing
 
-## Download
+Requires **JDK 17** and **Android SDK Platform 36** (`ANDROID_HOME` or `local.properties`).
 
-Grab the latest prebuilt minified APK (~1.5 MB) from the [Releases](https://github.com/meow-dot-py/weather-app/releases/latest) page.
-
----
-
-## Building & Running
-
-### Prerequisites
-* JDK 17
-* Android SDK (API 36 platform + build tools) configured via `ANDROID_HOME` or `local.properties`
-
-### Build & Test
 ```bash
-# Run unit tests
-./gradlew :app:testDebugUnitTest
-
-# Run Android Lint
-./gradlew :app:lintDebug
-
-# Build debug APK
-./gradlew :app:assembleDebug
-
-# Build minified R8 release APK (~1.5 MB, debug-signed for local sideloading)
-./gradlew :app:assembleRelease
+./gradlew :app:testDebugUnitTest   # JVM unit tests
+./gradlew :app:lintDebug           # Android Lint
+./gradlew :app:assembleDebug       # Debug APK
+./gradlew :app:assembleRelease     # Minified R8 APK (~1.5 MB)
 ```
 
-### Install via ADB
 ```bash
 adb install -r app/build/outputs/apk/release/app-release.apk
 ```
 
----
-
 ## Data Attribution
+
 Weather, air quality, and geocoding data provided by [Open-Meteo.com](https://open-meteo.com/) under CC BY 4.0.
 
 ## License
+
 MIT — Copyright (c) 2026 Johann 'M' Nestorida. See [LICENSE](LICENSE).
