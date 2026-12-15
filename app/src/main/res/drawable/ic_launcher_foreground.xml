@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Warm sun behind crisp white cloud on celeste sky -->
+    <path
+        android:fillColor="#FFD166"
+        android:pathData="M62,44m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,70h30c5.52,0 10,-4.48 10,-10 0,-5.18 -3.95,-9.44 -9,-9.95C68.25,43.65 62.45,39 55.5,39c-7.35,0 -13.45,5.38 -14.55,12.42C36.02,52.23 32,56.66 32,62c0,4.42 3.58,8 7,8z" />
+</vector>
