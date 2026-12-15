@@ -32,6 +32,12 @@ Zero API keys, zero trackers, zero location permissions — just fast local-firs
 
 ---
 
+## Download
+
+Grab the latest prebuilt minified APK (~1.5 MB) from the [Releases](https://github.com/meow-dot-py/weather-app/releases/latest) page.
+
+---
+
 ## Building & Running
 
 ### Prerequisites

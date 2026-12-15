@@ -147,7 +147,7 @@ fun CityManagerSheet(
                             color = WeatherColors.TextPrimary,
                             fontSize = 13.sp,
                         ),
-                        cursorBrush = SolidColor(WeatherColors.AccentPeach),
+                        cursorBrush = SolidColor(WeatherColors.AccentSky),
                         modifier = Modifier.weight(1f),
                     )
                     if (searchQuery.isNotEmpty()) {
@@ -186,7 +186,7 @@ fun CityManagerSheet(
                                 verticalAlignment = Alignment.CenterVertically,
                             ) {
                                 CircularProgressIndicator(
-                                    color = WeatherColors.AccentPeach,
+                                    color = WeatherColors.AccentSky,
                                     strokeWidth = 2.dp,
                                     modifier = Modifier.size(18.dp),
                                 )
@@ -219,7 +219,7 @@ fun CityManagerSheet(
                                 Spacer(Modifier.width(8.dp))
                                 Text(
                                     text = "Retry",
-                                    color = WeatherColors.AccentPeach,
+                                    color = WeatherColors.AccentSky,
                                     fontSize = 12.sp,
                                     fontWeight = FontWeight.SemiBold,
                                     modifier = Modifier.clickable(onClick = onRetrySearch),
@@ -292,7 +292,7 @@ fun CityManagerSheet(
                                         else -> {
                                             Text(
                                                 text = "+ Add",
-                                                color = WeatherColors.AccentPeach,
+                                                color = WeatherColors.AccentSky,
                                                 fontSize = 12.sp,
                                                 fontWeight = FontWeight.SemiBold,
                                                 modifier = Modifier
@@ -361,7 +361,7 @@ fun CityManagerSheet(
                             .background(WeatherColors.TileBg)
                             .border(
                                 width = 1.dp,
-                                color = if (isActive) WeatherColors.AccentPeach.copy(alpha = 0.6f) else WeatherColors.TileBorder,
+                                color = if (isActive) WeatherColors.AccentSky.copy(alpha = 0.6f) else WeatherColors.TileBorder,
                                 shape = RoundedCornerShape(16.dp),
                             )
                             .padding(horizontal = 12.dp, vertical = 10.dp),

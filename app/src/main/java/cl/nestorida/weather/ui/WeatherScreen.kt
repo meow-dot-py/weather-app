@@ -201,7 +201,7 @@ fun WeatherScreen(viewModel: WeatherViewModel) {
                             state = pullState,
                             isRefreshing = isPullRefreshing,
                             containerColor = WeatherColors.IndicatorBg,
-                            color = WeatherColors.AccentPeach,
+                            color = WeatherColors.AccentSky,
                             modifier = Modifier.align(Alignment.TopCenter),
                         )
                     },

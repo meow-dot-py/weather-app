@@ -175,7 +175,7 @@ private fun SegmentButton(
     Box(
         modifier = Modifier
             .clip(RoundedCornerShape(7.dp))
-            .background(if (selected) WeatherColors.AccentPeach else Color.Transparent)
+            .background(if (selected) WeatherColors.AccentSky else Color.Transparent)
             .clickable(onClick = onClick)
             .padding(horizontal = 12.dp, vertical = 6.dp),
     ) {

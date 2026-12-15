@@ -25,8 +25,8 @@ object WeatherColors {
     val SheetBorder = Color.White.copy(alpha = 0.12f)
     val HairlineDivider = Color.White.copy(alpha = 0.12f)
 
-    val AccentPeach = Color(0xFFF5B084)
-    val AccentInk = Color(0xFF120E0B)
+    val AccentSky = Color(0xFF56B4F5)
+    val AccentInk = Color(0xFF07131D)
     val RainBlue = Color(0xFF7FB6EA)
 
     val TextPrimary = Color(0xFFF5F6F8)
@@ -41,7 +41,7 @@ object WeatherColors {
 const val TABULAR_NUMS = "tnum"
 
 private val WeatherDarkColorScheme = darkColorScheme(
-    primary = WeatherColors.AccentPeach,
+    primary = WeatherColors.AccentSky,
     onPrimary = WeatherColors.AccentInk,
     background = WeatherColors.OledBlack,
     onBackground = WeatherColors.TextPrimary,

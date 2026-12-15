@@ -544,7 +544,7 @@ fun HourlyForecastCard(
                 .height(42.dp),
             shape = CircleShape,
             colors = ButtonDefaults.buttonColors(
-                containerColor = WeatherColors.AccentPeach,
+                containerColor = WeatherColors.AccentSky,
                 contentColor = WeatherColors.AccentInk,
             ),
             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 0.dp),
@@ -618,7 +618,7 @@ fun DailyForecastCard(
                             if (isSelected) {
                                 Modifier.border(
                                     1.dp,
-                                    WeatherColors.AccentPeach.copy(alpha = 0.6f),
+                                    WeatherColors.AccentSky.copy(alpha = 0.6f),
                                     RoundedCornerShape(12.dp),
                                 )
                             } else {
@@ -828,7 +828,7 @@ fun ErrorCityContent(
                 onClick = onRetry,
                 shape = CircleShape,
                 colors = ButtonDefaults.buttonColors(
-                    containerColor = WeatherColors.AccentPeach,
+                    containerColor = WeatherColors.AccentSky,
                     contentColor = WeatherColors.AccentInk,
                 ),
                 contentPadding = PaddingValues(horizontal = 28.dp, vertical = 10.dp),
